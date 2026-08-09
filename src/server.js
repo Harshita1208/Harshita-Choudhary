@@ -16,7 +16,7 @@ const app = express();
 app.use(express.json());
 
 // Register inventory routes
-app.use("/", webhookRoutes);
+app.use("/webhooks", webhookRoutes);
 
 // ============================================================
 // TEST SERVER
